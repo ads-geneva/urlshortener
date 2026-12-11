@@ -1,0 +1,8 @@
+flask_mysqldb
+flask
+MySQLdb.cursors 
+app
+flask_sqlalchemy
+os
+random
+gunicorn #unimplemented as I am not on linux and this would then need to be implemented once I am, which will not be done within time...
